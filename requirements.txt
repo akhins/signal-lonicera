@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+ccxt
+pandas
+pandas_ta
+sqlalchemy
+python-dotenv
+requests
